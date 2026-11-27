@@ -1,0 +1,38 @@
+
+=== Consulta 1 - Total faturado em fretes (BRL) por estado do cliente ===
+SELECT c.estado, COUNT(*) AS qtd_envios, ROUND(SUM(f.valor_frete_brl), 2) AS total_frete_brl
+FROM Fato_Envios f JOIN Dim_Cliente c ON c.sk_cliente = f.sk_cliente
+GROUP BY c.estado ORDER BY total_frete_brl DESC
+
+estado  qtd_envios  total_frete_brl
+    SC         123         55730.84
+    RS          91         38844.95
+    RJ          75         35314.92
+    SP          78         33831.18
+    PR          59         26624.19
+    PE          57         25426.58
+    BA          47         18728.62
+    NA          40         15706.12
+    MG          30         13321.47
+
+=== Consulta 2 - % de status de entrega por mês ===
+SELECT strftime(t.data, '%Y-%m') AS mes,
+       ROUND(100.0 * SUM((s.status_codigo = 'ENTREGUE')::INT)   / COUNT(*), 1) AS pct_entregue,
+       ROUND(100.0 * SUM((s.status_codigo = 'EM_TRANSITO')::INT) / COUNT(*), 1) AS pct_em_transito,
+       ROUND(100.0 * SUM((s.status_codigo = 'CANCELADO')::INT)  / COUNT(*), 1) AS pct_cancelado,
+       COUNT(*) AS total_envios
+FROM Fato_Envios f JOIN Dim_Tempo t ON t.sk_tempo = f.sk_tempo JOIN Dim_Status s ON s.sk_status = f.sk_status
+GROUP BY 1 ORDER BY 1
+
+    mes  pct_entregue  pct_em_transito  pct_cancelado  total_envios
+2025-01          55.7             24.6           19.7            61
+2025-02          60.7             27.9           11.5            61
+2025-03          52.8             32.1           15.1            53
+2025-04          63.8             20.7           15.5            58
+2025-05          57.1             30.4           12.5            56
+2025-06          42.6             38.9           18.5            54
+2025-07          59.7             25.4           14.9            67
+2025-08          64.8             25.9            9.3            54
+2025-09          45.5             40.0           14.5            55
+2025-10          50.0             37.5           12.5            48
+2025-11          48.5             27.3           24.2            33

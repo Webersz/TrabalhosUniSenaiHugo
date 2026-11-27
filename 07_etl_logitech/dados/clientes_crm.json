@@ -1,0 +1,422 @@
+[
+ {
+  "cliente_id": "CLI0001",
+  "nome_completo": "Luíza Pêra Souza",
+  "documento_cpf_cnpj": "80592042505",
+  "regiao_estado": "SC",
+  "categoria_conta": "Gold"
+ },
+ {
+  "id_cliente": "CLI0002",
+  "nome_completo": "JosÃ© da ConceiÃ§Ã£o Souza",
+  "documento_cpf_cnpj": "13815635002",
+  "regiao_estado": "ba",
+  "categoria_conta": "Bronze"
+ },
+ {
+  "id_cliente": "CLI0003",
+  "nome_completo": "Ãtalo Bezerra Pereira",
+  "documento_cpf_cnpj": "625.587.291-47",
+  "regiao_estado": "SC",
+  "categoria_conta": "Bronze"
+ },
+ {
+  "id_cliente": "CLI0004",
+  "nome_completo": "Márcia Araújo Pereira",
+  "documento_cpf_cnpj": "470.026.073-56",
+  "regiao_estado": "BA",
+  "categoria_conta": "Silver"
+ },
+ {
+  "id_cliente": "CLI0005",
+  "nome_completo": "Luíza Pêra Souza",
+  "documento_cpf_cnpj": "22739414214",
+  "regiao_estado": " BA ",
+  "categoria_conta": "Silver"
+ },
+ {
+  "cliente_id": "CLI0006",
+  "nome_completo": "ClÃ¡udia Ãngelo Souza",
+  "documento_cpf_cnpj": "60812156318",
+  "regiao_estado": " PE ",
+  "categoria_conta": "Bronze"
+ },
+ {
+  "cliente_id": "CLI0007",
+  "nome_completo": "Fábio Müller Oliveira",
+  "documento_cpf_cnpj": "600.213.001-13",
+  "regiao_estado": "SC",
+  "categoria_conta": "Bronze"
+ },
+ {
+  "ClienteID": "CLI0008",
+  "nome_completo": "André Siqueira Pereira",
+  "documento_cpf_cnpj": "149.431.774-65",
+  "regiao_estado": " MG ",
+  "categoria_conta": "Bronze"
+ },
+ {
+  "cliente_id": "CLI0009",
+  "nome_completo": "José da Conceição Pereira",
+  "documento_cpf_cnpj": "62317573289888",
+  "regiao_estado": " RS ",
+  "categoria_conta": "Silver"
+ },
+ {
+  "id_cliente": "CLI0010",
+  "nome_completo": "Luíza Pêra Silva",
+  "documento_cpf_cnpj": "416.387.390-14",
+  "regiao_estado": "sp",
+  "categoria_conta": "Bronze"
+ },
+ {
+  "cliente_id": "CLI0011",
+  "nome_completo": "Luíza Pêra Silva",
+  "documento_cpf_cnpj": "371.846.097-47",
+  "regiao_estado": "MG",
+  "categoria_conta": "Gold"
+ },
+ {
+  "cliente_id": "CLI0012",
+  "nome_completo": "João Gonçalves Oliveira",
+  "documento_cpf_cnpj": "896.351.096-59",
+  "regiao_estado": "RS",
+  "categoria_conta": "Silver"
+ },
+ {
+  "cliente_id": "CLI0013",
+  "nome_completo": "Cláudia Ângelo Pereira",
+  "documento_cpf_cnpj": "358.078.685-88",
+  "regiao_estado": "sp",
+  "categoria_conta": "Gold"
+ },
+ {
+  "cliente_id": "CLI0014",
+  "nome_completo": "Tânia Côrtes Silva",
+  "documento_cpf_cnpj": "161.065.478-01",
+  "regiao_estado": " PE ",
+  "categoria_conta": "Gold"
+ },
+ {
+  "id_cliente": "CLI0015",
+  "nome_completo": "Márcia Araújo Oliveira",
+  "documento_cpf_cnpj": "61.258.525/8998-24",
+  "regiao_estado": "pe",
+  "categoria_conta": "Gold"
+ },
+ {
+  "cliente_id": "CLI0016",
+  "nome_completo": "Hélio Nogueira Souza",
+  "documento_cpf_cnpj": "31796321470",
+  "regiao_estado": "RS",
+  "categoria_conta": "Bronze"
+ },
+ {
+  "cliente_id": "CLI0017",
+  "nome_completo": "Fábio Müller Oliveira",
+  "documento_cpf_cnpj": "37054036509",
+  "regiao_estado": "rj",
+  "categoria_conta": "Silver"
+ },
+ {
+  "cliente_id": "CLI0018",
+  "nome_completo": "JosÃ© da ConceiÃ§Ã£o Souza",
+  "documento_cpf_cnpj": "498.219.570-06",
+  "regiao_estado": "PR",
+  "categoria_conta": "Bronze"
+ },
+ {
+  "ClienteID": "CLI0019",
+  "nome_completo": "MÃ¡rcia AraÃºjo Pereira",
+  "documento_cpf_cnpj": "08.435.921/5211-02",
+  "regiao_estado": "rs",
+  "categoria_conta": "Silver"
+ },
+ {
+  "cliente_id": "CLI0020",
+  "nome_completo": "SÃ´nia MagalhÃ£es Souza",
+  "documento_cpf_cnpj": "90.059.524/6665-89",
+  "regiao_estado": "rs",
+  "categoria_conta": "Gold"
+ },
+ {
+  "ClienteID": "CLI0021",
+  "nome_completo": "Vânia Ferreira Souza",
+  "documento_cpf_cnpj": "010.721.088-62",
+  "regiao_estado": "sp",
+  "categoria_conta": "Gold"
+ },
+ {
+  "cliente_id": "CLI0022",
+  "nome_completo": "João Gonçalves Pereira",
+  "documento_cpf_cnpj": "995.293.303-45",
+  "regiao_estado": "rj",
+  "categoria_conta": "Gold"
+ },
+ {
+  "ClienteID": "CLI0023",
+  "nome_completo": "João Gonçalves Oliveira",
+  "documento_cpf_cnpj": "260.981.875-77",
+  "regiao_estado": "MG",
+  "categoria_conta": "Bronze"
+ },
+ {
+  "id_cliente": "CLI0024",
+  "nome_completo": "Sônia Magalhães Oliveira",
+  "documento_cpf_cnpj": "15.588.858/6620-13",
+  "regiao_estado": " SP ",
+  "categoria_conta": "Gold"
+ },
+ {
+  "id_cliente": "CLI0025",
+  "nome_completo": "Hélio Nogueira Souza",
+  "documento_cpf_cnpj": "775.560.720-27",
+  "regiao_estado": "pe",
+  "categoria_conta": "Gold"
+ },
+ {
+  "id_cliente": "CLI0026",
+  "nome_completo": "Ítalo Bezerra Pereira",
+  "documento_cpf_cnpj": "60127350026",
+  "regiao_estado": " PR ",
+  "categoria_conta": "Bronze"
+ },
+ {
+  "cliente_id": "CLI0027",
+  "nome_completo": "André Siqueira Oliveira",
+  "documento_cpf_cnpj": "95304205993",
+  "regiao_estado": " RJ ",
+  "categoria_conta": "Gold"
+ },
+ {
+  "cliente_id": "CLI0028",
+  "nome_completo": "João Gonçalves Pereira",
+  "documento_cpf_cnpj": "858.728.400-44",
+  "regiao_estado": "sc",
+  "categoria_conta": "Silver"
+ },
+ {
+  "id_cliente": "CLI0029",
+  "nome_completo": "Luíza Pêra Silva",
+  "documento_cpf_cnpj": "781.979.233-95",
+  "regiao_estado": "PR",
+  "categoria_conta": "Silver"
+ },
+ {
+  "cliente_id": "CLI0030",
+  "nome_completo": "Márcia Araújo Silva",
+  "documento_cpf_cnpj": "92251398869",
+  "regiao_estado": "RJ",
+  "categoria_conta": "Bronze"
+ },
+ {
+  "id_cliente": "CLI0031",
+  "nome_completo": "Fábio Müller Oliveira",
+  "documento_cpf_cnpj": "849.514.227-64",
+  "regiao_estado": "SC",
+  "categoria_conta": "Gold"
+ },
+ {
+  "cliente_id": "CLI0032",
+  "nome_completo": "HÃ©lio Nogueira Souza",
+  "documento_cpf_cnpj": "854.374.521-53",
+  "regiao_estado": " SP ",
+  "categoria_conta": "Silver"
+ },
+ {
+  "id_cliente": "CLI0033",
+  "nome_completo": "Fábio Müller Oliveira",
+  "documento_cpf_cnpj": "274.536.578-08",
+  "regiao_estado": "sc",
+  "categoria_conta": "Gold"
+ },
+ {
+  "cliente_id": "CLI0034",
+  "nome_completo": "João Gonçalves Silva",
+  "documento_cpf_cnpj": "894.099.544-72",
+  "regiao_estado": "PE",
+  "categoria_conta": "Bronze"
+ },
+ {
+  "cliente_id": "CLI0035",
+  "nome_completo": "José da Conceição Silva",
+  "documento_cpf_cnpj": "963.126.610-55",
+  "regiao_estado": "SP",
+  "categoria_conta": "Bronze"
+ },
+ {
+  "cliente_id": "CLI0036",
+  "nome_completo": "AndrÃ© Siqueira Oliveira",
+  "documento_cpf_cnpj": "825.504.601-86",
+  "regiao_estado": "sc",
+  "categoria_conta": "Gold"
+ },
+ {
+  "ClienteID": "CLI0037",
+  "nome_completo": "Ítalo Bezerra Silva",
+  "documento_cpf_cnpj": "330.280.427-14",
+  "regiao_estado": " RJ ",
+  "categoria_conta": "Silver"
+ },
+ {
+  "ClienteID": "CLI0038",
+  "nome_completo": "Tânia Côrtes Souza",
+  "documento_cpf_cnpj": "90590054714",
+  "regiao_estado": "RJ",
+  "categoria_conta": "Gold"
+ },
+ {
+  "ClienteID": "CLI0039",
+  "nome_completo": "LuÃ­za PÃªra Souza",
+  "documento_cpf_cnpj": "70.633.310/2391-92",
+  "regiao_estado": "SC",
+  "categoria_conta": "Gold"
+ },
+ {
+  "cliente_id": "CLI0040",
+  "nome_completo": "VÃ¢nia Ferreira Oliveira",
+  "documento_cpf_cnpj": "437.462.643-48",
+  "regiao_estado": " RJ ",
+  "categoria_conta": "Silver"
+ },
+ {
+  "ClienteID": "CLI0041",
+  "nome_completo": "Luíza Pêra Pereira",
+  "documento_cpf_cnpj": "07692758908174",
+  "regiao_estado": "sc",
+  "categoria_conta": "Gold"
+ },
+ {
+  "cliente_id": "CLI0042",
+  "nome_completo": "Ãtalo Bezerra Souza",
+  "documento_cpf_cnpj": "36128475531464",
+  "regiao_estado": "SC",
+  "categoria_conta": "Gold"
+ },
+ {
+  "ClienteID": "CLI0043",
+  "nome_completo": "AndrÃ© Siqueira Silva",
+  "documento_cpf_cnpj": "991.148.257-77",
+  "regiao_estado": "pr",
+  "categoria_conta": "Silver"
+ },
+ {
+  "cliente_id": "CLI0044",
+  "nome_completo": "VÃ¢nia Ferreira Pereira",
+  "documento_cpf_cnpj": "21853395286",
+  "regiao_estado": "sp",
+  "categoria_conta": "Gold"
+ },
+ {
+  "ClienteID": "CLI0045",
+  "nome_completo": "Ãtalo Bezerra Pereira",
+  "documento_cpf_cnpj": "119.593.842-79",
+  "regiao_estado": "RS",
+  "categoria_conta": "Silver"
+ },
+ {
+  "cliente_id": "CLI0046",
+  "nome_completo": "LuÃ­za PÃªra Souza",
+  "documento_cpf_cnpj": "07988436004447",
+  "regiao_estado": " RJ ",
+  "categoria_conta": "Gold"
+ },
+ {
+  "cliente_id": "CLI0047",
+  "nome_completo": "Fábio Müller Pereira",
+  "documento_cpf_cnpj": "393.534.893-17",
+  "regiao_estado": "SC",
+  "categoria_conta": "Silver"
+ },
+ {
+  "id_cliente": "CLI0048",
+  "nome_completo": "Márcia Araújo Silva",
+  "documento_cpf_cnpj": "41.056.906/3512-59",
+  "regiao_estado": "rs",
+  "categoria_conta": "Gold"
+ },
+ {
+  "cliente_id": "CLI0049",
+  "nome_completo": "José da Conceição Oliveira",
+  "documento_cpf_cnpj": "60768686614",
+  "regiao_estado": " SC ",
+  "categoria_conta": "Gold"
+ },
+ {
+  "id_cliente": "CLI0050",
+  "nome_completo": "FÃ¡bio MÃ¼ller Pereira",
+  "documento_cpf_cnpj": "780.570.815-56",
+  "regiao_estado": " PR ",
+  "categoria_conta": "Gold"
+ },
+ {
+  "id_cliente": "CLI0051",
+  "nome_completo": "Fábio Müller Oliveira",
+  "documento_cpf_cnpj": "406.427.741-41",
+  "regiao_estado": "BA",
+  "categoria_conta": "Silver"
+ },
+ {
+  "cliente_id": "CLI0052",
+  "nome_completo": "SÃ´nia MagalhÃ£es Silva",
+  "documento_cpf_cnpj": "93707867006",
+  "regiao_estado": "RS",
+  "categoria_conta": "Silver"
+ },
+ {
+  "cliente_id": "CLI0053",
+  "nome_completo": "André Siqueira Souza",
+  "documento_cpf_cnpj": "28623694294",
+  "regiao_estado": "ba",
+  "categoria_conta": "Gold"
+ },
+ {
+  "cliente_id": "CLI0054",
+  "nome_completo": "Cláudia Ângelo Souza",
+  "documento_cpf_cnpj": "23372708945",
+  "regiao_estado": " PR ",
+  "categoria_conta": "Bronze"
+ },
+ {
+  "cliente_id": "CLI0055",
+  "nome_completo": "FÃ¡bio MÃ¼ller Pereira",
+  "documento_cpf_cnpj": "53.741.708/2695-63",
+  "regiao_estado": "RS",
+  "categoria_conta": "Silver"
+ },
+ {
+  "ClienteID": "CLI0056",
+  "nome_completo": "Tânia Côrtes Oliveira",
+  "documento_cpf_cnpj": "046.005.355-43",
+  "regiao_estado": "PE",
+  "categoria_conta": "Gold"
+ },
+ {
+  "id_cliente": "CLI0057",
+  "nome_completo": "José da Conceição Souza",
+  "documento_cpf_cnpj": "01628908855",
+  "regiao_estado": "RS",
+  "categoria_conta": "Gold"
+ },
+ {
+  "cliente_id": "CLI0058",
+  "nome_completo": "José da Conceição Silva",
+  "documento_cpf_cnpj": "20705911656",
+  "regiao_estado": "PR",
+  "categoria_conta": "Silver"
+ },
+ {
+  "ClienteID": "CLI0059",
+  "nome_completo": "Hélio Nogueira Silva",
+  "documento_cpf_cnpj": "453.490.619-26",
+  "regiao_estado": "sp",
+  "categoria_conta": "Bronze"
+ },
+ {
+  "id_cliente": "CLI0060",
+  "nome_completo": "Sônia Magalhães Oliveira",
+  "documento_cpf_cnpj": "92980519821913",
+  "regiao_estado": "pe",
+  "categoria_conta": "Bronze"
+ }
+]

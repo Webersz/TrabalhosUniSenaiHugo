@@ -11,3 +11,5 @@
 | relatorios | PDFs de entrega (um por trabalho) | `python gerar_relatorios.py` |
 
 Dependências: `pip install numpy pandas scikit-learn matplotlib duckdb openpyxl xgboost catboost lightgbm imbalanced-learn streamlit joblib reportlab`
+
+Adicionados depois: `06_data_drift` (Trabalho 10), `07_etl_logitech` (Trabalho 05 - ETL: `python etl_logitech.py`) e `08_simulado` (gabarito comentado, PDF em `relatorios/08_simulado.pdf`; PDFs extras via `python gerar_pdf_extra.py`).

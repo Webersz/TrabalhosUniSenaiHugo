@@ -1,0 +1,3 @@
+ID_Transacao,Data_Envio,ID_Cliente,Valor_Frete_USD,Status_Entrega,motivo
+TX90001,31/02/2025,CLI0001,50.0,Entregue,data inválida: '31/02/2025'
+TX90002,ontem,CLI0002,70.0,Entregue,data inválida: 'ontem'
