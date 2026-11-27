@@ -1,0 +1,7 @@
+temperature     Kolmogorov-Smirnov (ks_2samp)      stat=0.3788 p=8.497e-63 DRIFT
+humidity        Kolmogorov-Smirnov (ks_2samp)      stat=0.4820 p=1.376e-105 DRIFT
+wind_speed      Kolmogorov-Smirnov (ks_2samp)      stat=0.0300 p=7.594e-01 estável
+precipitation   Kolmogorov-Smirnov (ks_2samp)      stat=0.3560 p=1.158e-56 DRIFT
+sky_condition   Qui-Quadrado (chi2_contingency)    stat=736.6759 p=1.079e-160 DRIFT
+
+Decisão: ACIONAR RETREINAMENTO | drift em 80.0% das colunas | alertas DQ: {'temperature': 5.0}

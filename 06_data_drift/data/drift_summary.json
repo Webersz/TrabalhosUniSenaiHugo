@@ -1,0 +1,82 @@
+{
+  "timestamp_execucao": "2026-11-27T03:05:15",
+  "alpha": 0.05,
+  "total_variaveis_analisadas": 5,
+  "variaveis_com_drift": [
+    "temperature",
+    "humidity",
+    "precipitation",
+    "sky_condition"
+  ],
+  "percentual_colunas_com_drift": 80.0,
+  "alertas_data_quality": {
+    "temperature": 5.0
+  },
+  "decisao_retreinamento": "ACIONAR RETREINAMENTO",
+  "acionar_retreinamento": true,
+  "metricas_por_coluna": {
+    "temperature": {
+      "tipo": "numérica",
+      "teste": "Kolmogorov-Smirnov (ks_2samp)",
+      "estatistica": 0.3787894736842105,
+      "p_value": 8.497327445292499e-63,
+      "drift": true,
+      "nulos_referencia": 0.0,
+      "nulos_producao": 0.05,
+      "media_ref": 21.884433796016214,
+      "media_prod": 26.006321590113956
+    },
+    "humidity": {
+      "tipo": "numérica",
+      "teste": "Kolmogorov-Smirnov (ks_2samp)",
+      "estatistica": 0.482,
+      "p_value": 1.3758331243978358e-105,
+      "drift": true,
+      "nulos_referencia": 0.0,
+      "nulos_producao": 0.0,
+      "media_ref": 54.186216452506066,
+      "media_prod": 67.53273696813741
+    },
+    "wind_speed": {
+      "tipo": "numérica",
+      "teste": "Kolmogorov-Smirnov (ks_2samp)",
+      "estatistica": 0.03,
+      "p_value": 0.7593695685682871,
+      "drift": false,
+      "nulos_referencia": 0.0,
+      "nulos_producao": 0.0,
+      "media_ref": 6.2050740872189305,
+      "media_prod": 5.985434156655859
+    },
+    "precipitation": {
+      "tipo": "numérica",
+      "teste": "Kolmogorov-Smirnov (ks_2samp)",
+      "estatistica": 0.35600000000000004,
+      "p_value": 1.1582681881726136e-56,
+      "drift": true,
+      "nulos_referencia": 0.0,
+      "nulos_producao": 0.0,
+      "media_ref": 0.9286670685342872,
+      "media_prod": 2.319630528987802
+    },
+    "sky_condition": {
+      "tipo": "categórica",
+      "teste": "Qui-Quadrado (chi2_contingency)",
+      "estatistica": 736.6759071307386,
+      "p_value": 1.078597206167572e-160,
+      "drift": true,
+      "nulos_referencia": 0.0,
+      "nulos_producao": 0.0,
+      "distribuicao_ref": {
+        "clear": 0.603,
+        "cloudy": 0.311,
+        "rainy": 0.086
+      },
+      "distribuicao_prod": {
+        "clear": 0.099,
+        "cloudy": 0.312,
+        "rainy": 0.589
+      }
+    }
+  }
+}
