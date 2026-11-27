@@ -1,0 +1,9 @@
+Treino: 14012 | Teste: 3503 | % falhas treino: 4.28%
+
+TABELA COMPARATIVA ORIGINAL
+              Modelo  Recall  Precisão  FP  FN
+Regressão Logística   0.950     0.425 154   6
+      Random Forest   0.817     0.605  64  22
+            XGBoost   0.825     0.669  49  21
+           CatBoost   0.842     0.664  51  19
+           LightGBM   0.817     0.700  42  22

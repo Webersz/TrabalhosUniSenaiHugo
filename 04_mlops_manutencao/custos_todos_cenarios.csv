@@ -1,0 +1,16 @@
+Modelo,Recall,Precisão,Alarmes Falsos (FP),Falhas Perdidas (FN),Custo Financeiro Total (R$),Cenário
+Regressão Logística,0.95,0.4253731343283582,154,6,167000,A) Features base + Class Weights
+Random Forest,0.8166666666666667,0.6049382716049383,64,22,362000,A) Features base + Class Weights
+XGBoost,0.825,0.668918918918919,49,21,339500,A) Features base + Class Weights
+CatBoost,0.8416666666666667,0.6644736842105263,51,19,310500,A) Features base + Class Weights
+LightGBM,0.8166666666666667,0.7,42,22,351000,A) Features base + Class Weights
+Regressão Logística,0.925,0.43359375,145,9,207500,B) Features avançadas + Class Weights
+Random Forest,0.85,0.6710526315789473,50,18,295000,B) Features avançadas + Class Weights
+XGBoost,0.8166666666666667,0.7716535433070866,29,22,344500,B) Features avançadas + Class Weights
+CatBoost,0.8666666666666667,0.7172413793103448,41,16,260500,B) Features avançadas + Class Weights
+LightGBM,0.825,0.7795275590551181,28,21,329000,B) Features avançadas + Class Weights
+Regressão Logística,0.9166666666666666,0.4721030042918455,123,10,211500,C) Features avançadas + SMOTE
+Random Forest,0.8583333333333333,0.6094674556213018,66,17,288000,C) Features avançadas + SMOTE
+XGBoost,0.8416666666666667,0.696551724137931,44,19,307000,C) Features avançadas + SMOTE
+CatBoost,0.8666666666666667,0.6842105263157895,48,16,264000,C) Features avançadas + SMOTE
+LightGBM,0.85,0.7183098591549296,40,18,290000,C) Features avançadas + SMOTE

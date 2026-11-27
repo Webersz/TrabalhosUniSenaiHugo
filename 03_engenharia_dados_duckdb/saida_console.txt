@@ -1,0 +1,20 @@
+
+=== Q1 - Lucratividade por Categoria ===
+  categoria  receita_total  lucro_bruto_total
+Informática        25700.0             7700.0
+Periféricos         2390.0              980.0
+      Áudio         1260.0              510.0
+
+=== Q2 - Desempenho por Vendedor/Região ===
+  nome_vendedor   regiao  receita_total
+  Rafael Duarte Nordeste        12350.0
+Marcos Oliveira  Sudeste        11520.0
+ Patrícia Gomes      Sul         5480.0
+
+=== Q3 - Receita e Ticket Médio por Pagamento ===
+  forma_pagamento  receita_total  total_itens  ticket_medio
+Cartão de Crédito        24200.0          7.0       3457.14
+           Boleto         3250.0          6.0        541.67
+              PIX         1900.0         11.0        172.73
+
+Arquivo gerado: data_warehouse_v2.xlsx

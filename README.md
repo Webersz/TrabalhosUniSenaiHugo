@@ -1,0 +1,12 @@
+# Trabalhos UniSENAI - Engenharia de Dados e MLOps / Machine Learning
+
+| Pasta | Trabalho | Rodar |
+|---|---|---|
+| 01_series_temporais | Previsão de vendas PS5 (Desafios 1-4) | `python previsao_ps5.py` |
+| 02_risco_credito_rf | Risco de crédito com Random Forest | `python risco_credito.py` |
+| 03_engenharia_dados_duckdb | OLTP 3FN -> Star Schema -> Excel | `python pipeline_dw.py` |
+| 04_mlops_manutencao | Pipeline MLOps (features, SMOTE, custo) | `python app_manutencao_otimizado.py` |
+| 05_iot_streamlit | Simulador IoT + histórico (Q4) | `python treinar_modelos.py && streamlit run app_iot.py` |
+| relatorios | PDFs de entrega (um por trabalho) | `python gerar_relatorios.py` |
+
+Dependências: `pip install numpy pandas scikit-learn matplotlib duckdb openpyxl xgboost catboost lightgbm imbalanced-learn streamlit joblib reportlab`

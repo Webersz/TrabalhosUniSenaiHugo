@@ -1,0 +1,38 @@
+SMOTE: treino 14007 -> 26814 linhas | falhas 600 -> 13407 | teste inalterado: 3502 linhas
+
+====================================================================================================
+A) Features base + Class Weights
+====================================================================================================
+             Modelo Recall Precisão  Alarmes Falsos (FP)  Falhas Perdidas (FN) Custo Financeiro Total (R$)
+Regressão Logística  0.950    0.425                  154                     6                  R$ 167.000
+      Random Forest  0.817    0.605                   64                    22                  R$ 362.000
+            XGBoost  0.825    0.669                   49                    21                  R$ 339.500
+           CatBoost  0.842    0.664                   51                    19                  R$ 310.500
+           LightGBM  0.817    0.700                   42                    22                  R$ 351.000
+
+====================================================================================================
+B) Features avançadas + Class Weights
+====================================================================================================
+             Modelo Recall Precisão  Alarmes Falsos (FP)  Falhas Perdidas (FN) Custo Financeiro Total (R$)
+Regressão Logística  0.925    0.434                  145                     9                  R$ 207.500
+      Random Forest  0.850    0.671                   50                    18                  R$ 295.000
+            XGBoost  0.817    0.772                   29                    22                  R$ 344.500
+           CatBoost  0.867    0.717                   41                    16                  R$ 260.500
+           LightGBM  0.825    0.780                   28                    21                  R$ 329.000
+
+====================================================================================================
+C) Features avançadas + SMOTE
+====================================================================================================
+             Modelo Recall Precisão  Alarmes Falsos (FP)  Falhas Perdidas (FN) Custo Financeiro Total (R$)
+Regressão Logística  0.917    0.472                  123                    10                  R$ 211.500
+      Random Forest  0.858    0.609                   66                    17                  R$ 288.000
+            XGBoost  0.842    0.697                   44                    19                  R$ 307.000
+           CatBoost  0.867    0.684                   48                    16                  R$ 264.000
+           LightGBM  0.850    0.718                   40                    18                  R$ 290.000
+
+PERGUNTA 1 - Recall dos Gradient Boosting (A -> B -> C)
+  XGBoost  : 0.825 -> 0.817 (-0.008) -> 0.842 (+0.025 c/ SMOTE)
+  CatBoost : 0.842 -> 0.867 (+0.025) -> 0.867 (+0.000 c/ SMOTE)
+  LightGBM : 0.817 -> 0.825 (+0.008) -> 0.850 (+0.025 c/ SMOTE)
+
+RECOMENDAÇÃO: Regressão Logística | A) Features base + Class Weights | custo R$ 167,000 | recall 0.950

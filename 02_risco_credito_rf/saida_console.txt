@@ -1,0 +1,37 @@
+=== PARTE 1 ===
+Acurácia OOB (Treino): 0.9344
+ROC-AUC no Teste: 0.8566
+
+=== PARTE 2: Importância das variáveis ===
+RendaMensal          0.4121
+ScoreCredito         0.3555
+EmprestimosAtivos    0.2324
+-> Maior impacto: RendaMensal (41.2%)
+
+=== PARTE 3 ===
+Proporção de inadimplentes na base completa: 6.75% (135 de 2000)
+Acurácia de um 'modelo bobo' que sempre prevê adimplente: 0.9325
+
+Matriz de confusão (limiar 0,5):
+[[370   3]
+ [ 25   2]]
+
+Classification report:
+              precision    recall  f1-score   support
+
+           0      0.937     0.992     0.964       373
+           1      0.400     0.074     0.125        27
+
+    accuracy                          0.930       400
+   macro avg      0.668     0.533     0.544       400
+weighted avg      0.900     0.930     0.907       400
+
+=== PARTE 4: Desafio extra ===
+         Configuração  Recall(1)  Precisão(1)  Acurácia  FP
+    Base, limiar 0,50      0.074        0.400     0.930   3
+    Base, limiar 0,30      0.259        0.350     0.918  13
+    Base, limiar 0,20      0.556        0.357     0.902  27
+balanced, limiar 0,50      0.704        0.268     0.850  52
+balanced, limiar 0,40      0.741        0.225     0.810  69
+balanced, limiar 0,30      0.815        0.200     0.768  88
+ROC-AUC balanced: 0.8610

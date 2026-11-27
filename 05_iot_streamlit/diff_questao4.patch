@@ -1,0 +1,30 @@
+42a43,56
+> # --- Questão 4: histórico das últimas 5 leituras guardado na sessão ---
+> if "historico" not in st.session_state:
+>     st.session_state.historico = []          # lista de dicts (mais recente primeiro)
+> TAMANHO_HISTORICO = 5
+> 
+> def registrar_leitura(leitura, resultado):
+>     st.session_state.historico.insert(0, {
+>         "Horário": datetime.now().strftime("%H:%M:%S"),
+>         "Status de Operação": leitura["status_operacao"],
+>         "Pressão de Saída (bar)": round(leitura["pressao_saida"], 2),
+>         "Predição": resultado,
+>     })
+>     del st.session_state.historico[TAMANHO_HISTORICO:]   # mantém só as 5 últimas
+> 
+43a58,68
+> st.subheader("📋 Histórico Recente (últimas 5 leituras)")
+> area_historico = st.empty()
+> 
+> def desenhar_historico():
+>     if st.session_state.historico:
+>         area_historico.dataframe(pd.DataFrame(st.session_state.historico),
+>                                  use_container_width=True, hide_index=True)
+>     else:
+>         area_historico.info("Aguardando a primeira leitura... clique em Iniciar.")
+> 
+> desenhar_historico()   # mostra o histórico existente mesmo com a simulação parada
+53a79,80
+>     registrar_leitura(leitura, resultado)
+>     desenhar_historico()
