@@ -2,7 +2,7 @@
 
 | Pasta | Trabalho | Rodar |
 |---|---|---|
-| 01_series_temporais | Previsão de vendas PS5 (Desafios 1-4) | `python previsao_ps5.py` |
+| 01_series_temporais | Previsão de vendas PS5 (Desafios 1-4) | `python previsao_ps5.py` (seed 8216) |
 | 02_risco_credito_rf | Risco de crédito com Random Forest | `python risco_credito.py` |
 | 03_engenharia_dados_duckdb | OLTP 3FN -> Star Schema -> Excel | `python pipeline_dw.py` |
 | 04_mlops_manutencao | Pipeline MLOps (features, SMOTE, custo) | `python app_manutencao_otimizado.py` |

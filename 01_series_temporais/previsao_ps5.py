@@ -13,8 +13,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 # ---------------------------------------------------------------- Desafio 1
-# >>> TROQUE pelos 4 ÚLTIMOS DÍGITOS DA SUA MATRÍCULA <<<
-SEMENTE = 1234
+# 4 últimos dígitos da matrícula 2208216
+SEMENTE = 8216
 DESVIO_RUIDO = 1500          # antes: 600
 np.random.seed(SEMENTE)
 

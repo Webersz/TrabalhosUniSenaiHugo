@@ -15,7 +15,7 @@ B = ParagraphStyle("B", fontName="DV", fontSize=9.5, leading=14, spaceAfter=6)
 H1 = ParagraphStyle("H1", fontName="DVB", fontSize=15, leading=19, spaceAfter=8, spaceBefore=6, textColor=colors.HexColor("#0b3d91"))
 H2 = ParagraphStyle("H2", fontName="DVB", fontSize=11.5, leading=15, spaceAfter=5, spaceBefore=8)
 C = ParagraphStyle("C", fontName="DVM", fontSize=6.8, leading=8.4, backColor=colors.HexColor("#f3f4f6"), borderPadding=4, spaceAfter=8)
-NOME = "[SEU NOME COMPLETO]"
+NOME = "Bernardo Weber da Silva (Matrícula 2208216)"
 
 def P(t): return Paragraph(t, B)
 def code(path, ini=None, fim=None):
@@ -45,16 +45,16 @@ build("01_series_temporais.pdf", capa("Análise de Séries Temporais<br/>Previs�
  Paragraph("Resolução dos Desafios 1 a 4", H1),
  P("O repositório original da disciplina não estava acessível; o script base foi reconstruído a partir do enunciado "
    "(histórico simulado de 24 meses + projeção com drift, estilo ARIMA(0,1,0)) e já incorpora as alterações pedidas. "
-   "<b>Atenção:</b> a semente usada foi <b>1234</b> (placeholder). Troque a constante SEMENTE pelos 4 últimos dígitos da sua matrícula e rode de novo; os números abaixo mudam levemente."),
+   "Semente usada: <b>8216</b> (4 últimos dígitos da matrícula 2208216)."),
  Paragraph("Desafio 1 - Sensibilidade e volatilidade", H2),
- P("Com a mesma semente, ao subir o desvio do ruído de 600 para 1.500, o crescimento médio calculado passou de 533,4 para 550,9 un/mês "
-   "(valor final com seed 1234: 527,1 un/mês, pois o ruído é gerado diretamente com sigma = 1.500) e o desvio das variações mensais subiu de 1.135,8 para 2.839,5. "
+ P("Com a semente 8216 e o desvio do ruído em 1.500, o crescimento médio calculado foi de <b>361,3 un/mês</b> e o desvio das variações mensais foi de 2.228,7. "
+   "Com a mesma semente e desvio 600: crescimento 496,0 un/mês e desvio das variações 876,3. Ao aumentar o ruído, a taxa estimada caiu cerca de 27% e a volatilidade das variações mais que dobrou. "
    "Explicação: o crescimento médio é a média de diff() = (último - primeiro)/23, dependendo só das duas pontas da série. O valor esperado continua em torno de "
-   "521 un/mês, mas a variância do estimador cresce 6,25x (desvio de cerca de 37 para 92 un/mês). Ou seja, a taxa fica muito mais instável e, como a margem de erro "
-   "usa o desvio das variações, a faixa de incerteza da projeção fica bem mais larga."),
+   "521 un/mês (tendência de 20.000 a 32.000), mas a variância do estimador cresce 6,25x (desvio de cerca de 37 para 92 un/mês), então com ruído alto a taxa fica instável e pode "
+   "se afastar bastante do valor verdadeiro (aqui, subestimou). Como a margem de erro usa o desvio das variações, a faixa de incerteza da projeção também fica bem mais larga."),
  Paragraph("Desafios 2 e 3 - Horizonte de 12 meses e sazonalidade", H2),
  P("Horizonte alterado para 12 meses (meses_futuros com periods=12 e laço range(1, 13)). A margem de erro acumulada cresce com a raiz do horizonte "
-   "(1,96 x sigma x raiz(h)): de +-4.810 em jan/2026 até +-16.662 em dez/2026. Em novembro e dezembro a previsão recebe +35% (data.month in (11, 12))."),
+   "(1,96 x sigma x raiz(h)): de +-4.368 em jan/2026 até +-15.132 em dez/2026. Em novembro e dezembro a previsão recebe +35% (data.month in (11, 12))."),
  txt(t1 + "projecoes.csv"),
  Paragraph("Desafio 4 - Dashboard de cenários", H2), img(t1 + "dashboard_cenarios_ps5.png"),
  P("Cenário otimista = crescimento médio x 1,15; pessimista = x 0,75; faixa sombreada = IC 95% do cenário base. A sazonalidade de 35% foi aplicada aos três cenários para comparação justa."),
